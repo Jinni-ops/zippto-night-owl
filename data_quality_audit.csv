@@ -1,0 +1,9 @@
+Issue,Rows affected,Before,After,Fix
+City spellings,102359,340249,340249,Standardised using store master
+UTC timestamps,102224,340249,340249,Converted UTC to IST
+Duplicate orders,3702,340249,336547,Removed repeated verified order IDs
+Test orders,900,336547,335647,Excluded test transactions
+Refund rows,10005,335647,325642,Linked to original delivered orders
+Cancelled orders,8661,325642,316981,Excluded non-delivered orders
+Missing promo codes,280899,316981,316981,Missing code retained as no recorded promo
+Missing delivery duration,18921,316981,316981,Verified no missing duration in delivered data
